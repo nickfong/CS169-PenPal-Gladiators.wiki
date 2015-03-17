@@ -4,6 +4,7 @@
 ### Client Meeting Notes
 - [Meeting 1 Notes](https://github.com/Fong-/CS169-PenPal-Gladiators/wiki/Meeting-1-Notes)
 - [Survey Proposals](https://github.com/Fong-/CS169-PenPal-Gladiators/wiki/Survey-Proposals-Meeting)
+- [Iteration 2 Initial Meeting](https://github.com/Fong-/CS169-PenPal-Gladiators/wiki/Iteration-2-Initial-Meeting)
 
 ### Deliverable Meeting Notes
 - [Deliverable 1-1 Meeting](https://github.com/Fong-/CS169-PenPal-Gladiators/wiki/Iteration-1-1-Meeting)
